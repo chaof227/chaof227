@@ -1,0 +1,85 @@
+{
+  "username": "chihao2207",
+  "displayName": "CHAOF 22",
+  "fullName": "V. N. Chi Hao",
+  "role": "Web development && Information Security",
+  "location": "Ho Chi Minh, Viet Nam",
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": {
+      "left": 32,
+      "top": 50,
+      "size": 800
+    },
+    "backgroundTolerance": 40
+  },
+  "about": [
+    {
+      "message": "I am very passionate about computers",
+      "date": "2026"
+    },
+    {
+      "message": "my dream is to become a web developer, or perhaps a cybersecurity specialist",
+      "date": "2026"
+    },
+    {
+      "message": "The time I begin pursuing my dream is from 2026",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C++",
+    "JavaScript",
+    "TypeScript",
+    "PostgreSQL",
+    "Nmap",
+    "Burp Suite",
+    "Wireshark",
+    "Metasploit",
+    "Wazuh",
+    "Splunk",
+    "Nessus",
+    "OpenVAS",
+    "Prisma",
+    "Node.js",
+    "Visual Studio Code"
+  ],
+  "projects": [
+    {
+      "name": "labbooking",
+      "title": "Lab Booking",
+      "url": "https://github.com/chihao2207/labbooking",
+      "description": "Booking system for hotel practice labs: students request a slot, lecturers approve or reject, admins manage rooms.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Prisma",
+        "PostgreSQL",
+        "Three.js"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:haovo8469@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/chaof_227",
+      "icon": "telegram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/chihao2207",
+      "icon": "github"
+    },
+    {
+      "label": "Repos",
+      "url": "https://github.com/chihao2207?tab=repositories",
+      "icon": "github"
+    }
+  ]
+}
