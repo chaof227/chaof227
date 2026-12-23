@@ -49,7 +49,7 @@
     {
       "name": "labbooking",
       "title": "Lab Booking",
-      "url": "https://github.com/chihao2207/labbooking",
+      "url": "https://github.com/chaof227/labbooking",
       "description": "Booking system for hotel practice labs: students request a slot, lecturers approve or reject, admins manage rooms.",
       "language": "TypeScript",
       "tags": [
@@ -73,12 +73,12 @@
     },
     {
       "label": "GitHub",
-      "url": "https://github.com/chihao2207",
+      "url": "https://github.com/chaof227",
       "icon": "github"
     },
     {
       "label": "Repos",
-      "url": "https://github.com/chihao2207?tab=repositories",
+      "url": "https://github.com/chaof227?tab=repositories",
       "icon": "github"
     }
   ]
