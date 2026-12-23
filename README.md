@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<a href="mailto:haovo8469@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-email-dark.svg"><img src="./profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+<a href="mailto:chaof227@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-email-dark.svg"><img src="./profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
 <a href="https://t.me/chaof_227"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-telegram-dark.svg"><img src="./profile/cards/link-telegram-light.svg" width="23%" alt="Telegram"></picture></a>
 <a href="https://github.com/chihao2207"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-github-dark.svg"><img src="./profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
 <a href="https://github.com/chihao2207?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-repos-dark.svg"><img src="./profile/cards/link-repos-light.svg" width="23%" alt="Repos"></picture></a>
