@@ -5,11 +5,11 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: Python, C++, JavaScript, TypeScript, PostgreSQL, Nmap, Burp Suite, Wireshark, Metasploit, Wazuh, Splunk, Nessus, OpenVAS, Prisma, Node.js, Visual Studio Code"></picture></p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub activity: 240 commits, 18 PRs, 7 issues, 3 stars, 6 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by code size: TypeScript 52%, Python 24%, C++ 12%, JavaScript 8%, CSS 3%, Other 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub activity: 3 commits, 0 PRs, 0 issues, 1 stars, 2 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by code size: TypeScript 84%, JavaScript 10%, Shell 4%, PLpgSQL 1%, CSS 1%"></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="862 contributions in the past year, current streak 1 days, longest streak 22 days"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="6 contributions in the past year, current streak 1 days, longest streak 1 days"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-heading-dark.svg"><img src="./profile/cards/projects-heading-light.svg" width="100%" alt="Projects"></picture></p>
 
