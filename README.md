@@ -9,7 +9,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by code size: TypeScript 84%, JavaScript 10%, Shell 4%, PLpgSQL 1%, CSS 1%"></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="7 contributions in the past year, current streak 1 days, longest streak 1 days"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="7 contributions in the past year, current streak 0 days, longest streak 1 days"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-heading-dark.svg"><img src="./profile/cards/projects-heading-light.svg" width="100%" alt="Projects"></picture></p>
 
